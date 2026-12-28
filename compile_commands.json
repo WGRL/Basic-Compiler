@@ -1,0 +1,79 @@
+[
+  {
+    "file": "main.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "main.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/ast_tree.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/ast_tree.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/lexer.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/lexer.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/node.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/node.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/parser.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/parser.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/static_parser.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/static_parser.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  },
+  {
+    "file": "src/token_types.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-g",
+      "src/token_types.cpp",
+      "-I./headers/",
+      "--std=c++20"
+    ],
+    "directory": "/home/wgrl/Projects/Dartmouth-BASIC-compiler/cpp"
+  }
+]
